@@ -1,0 +1,160 @@
+# Marina del Rey Windows — Site
+
+## Run locally
+
+```powershell
+npm install
+npm run dev
+```
+
+## Build for production
+
+```powershell
+npm run build
+```
+
+## Vercel compatibility checklist
+
+1. Make sure the project is pushed to a GitHub/GitLab repository.
+2. In Vercel, import the repo and use the default settings:
+   - Framework Preset: Vite
+   - Build Command: `npm run build`
+   - Output Directory: `dist`
+3. Keep all image files inside the `public` folder so Vercel serves them correctly.
+4. Use root-relative image paths such as `/logo.png` or `/hero-image.png`.
+5. If you add new assets, rebuild and redeploy.
+
+## EmailJS compatibility checklist
+
+1. Keep the EmailJS public key in the frontend code as shown in the form component.
+2. Make sure the EmailJS service ID, template ID, and public key match your EmailJS account.
+3. Ensure the template in EmailJS has fields that match the form field names used by the form.
+4. For this project, the form sends a single combined `message` value that includes the other answers.
+5. Test the form from the live site after deployment to confirm emails arrive.
+
+## Deploy to Vercel
+
+Push the project to Git and import it into Vercel. Vercel will run `npm run build` and serve the contents of `dist`.
+
+
+
+Use the uploaded logo as the brand inspiration for the website.
+
+Brand name:
+Gateway Signature Painting Co.
+
+Location:
+Los Angeles, CA
+
+Tagline:
+Fresh Paint. Clean Finish. Coastal Quality.
+
+Brand style:
+The website should match the logo’s clean coastal painting theme. It should feel professional, bright, reliable, and polished, with a Los Angeles coastal home aesthetic.
+
+Color palette:
+- Warm cream for backgrounds and soft sections
+- Ocean blue for buttons, accents, links, and service highlights
+- Soft gold for small decorative accents, dividers, icons, and callout details
+- Charcoal/black for main text, headings, navigation, and contrast
+
+Suggested CSS variables:
+:root {
+  --cream: #F8F3E7;
+  --warm-white: #FFFDF8;
+  --ocean-blue: #0E5F96;
+  --deep-ocean-blue: #073B5C;
+  --soft-gold: #D9A441;
+  --charcoal: #101820;
+  --muted-charcoal: #3A3A3A;
+}
+
+Design direction:
+Create a clean, coastal, premium residential painting website. Use warm cream backgrounds, charcoal headings, ocean blue buttons, and soft gold accent lines. The overall layout should feel trustworthy and service-based, not overly artistic or cluttered.
+
+Header:
+- Add logo on the left
+- Navigation links: Home, Services, Gallery, Service Areas, Reviews, Contact
+- Add a clear button on the right: “Get a Free Estimate”
+
+Hero section:
+- Use a warm cream or light background
+- Add the logo or a branded house-painting/coastal visual
+- Headline: “Clean, Reliable Painting for LA Homes”
+- Subheadline: “Interior and exterior painting with clean prep work, sharp finishes, and reliable service from start to finish.”
+- Primary button: “Get a Free Estimate”
+- Secondary button: “View Our Work”
+- Add trust line: “Interior Painting • Exterior Painting • Cabinets • Trim • Stucco • Doors”
+
+Brand voice:
+Professional, direct, local, and trustworthy. Avoid sounding gimmicky. The copy should make homeowners feel like the company is clean, careful, and dependable.
+
+Homepage sections:
+1. Hero
+2. Services
+3. Why Choose Gateway Signature Painting Co.
+4. LA House Painting Section
+5. Our Process
+6. Gallery / Before & After
+7. Reviews
+8. Service Areas
+9. Free Estimate Contact Form
+10. Footer
+
+Services section:
+Create cards with icons or simple visual accents for:
+- Interior Painting
+- Exterior Painting
+- Cabinet Painting
+- Trim, Doors & Detail Work
+- Stucco Painting
+- Prep & Minor Surface Repair
+
+Why choose us section:
+Use these points:
+- Clean worksites
+- Careful prep work
+- Sharp lines and smooth finishes
+- Clear communication
+- Reliable scheduling
+- Local LA service
+
+LA-specific copy:
+“Los Angeles homes deal with strong sun, coastal air, older paint layers, stucco wear, and high curb-appeal expectations. Gateway Signature Painting Co. helps homeowners refresh and protect their properties with clean prep work, durable finishes, and colors that fit the home and neighborhood.”
+
+Process section:
+Create a four-step process:
+1. Request an Estimate
+2. Walkthrough or Photo Review
+3. Prep, Prime & Paint
+4. Final Cleanup & Walkthrough
+
+Contact form fields:
+- Name
+- Phone Number
+- Email
+- Project Type: Interior, Exterior, Cabinets, Trim, Other
+- City or Neighborhood
+- Desired Timeline
+- Project Description
+- Optional Photo Upload
+
+Footer:
+Include:
+Gateway Signature Painting Co.
+Los Angeles, CA
+Fresh Paint. Clean Finish. Coastal Quality.
+Phone number placeholder
+Email placeholder
+Service areas placeholder
+Links to Home, Services, Gallery, Contact
+
+Important design notes:
+- Make the site fully responsive for mobile and desktop.
+- Use strong spacing and clean section separation.
+- Buttons should be ocean blue with cream or white text.
+- Gold should be used sparingly as an accent, not as the main color.
+- Use charcoal for readable text.
+- Avoid bright neon colors.
+- Avoid generic stock-photo-heavy design.
+- Make the website feel like a real local service business that homeowners would trust.
